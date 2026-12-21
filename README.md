@@ -1,54 +1,39 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="100px" width="auto">
-  <h1>Hi, I'm Francesco</h1>
-  <h3>Passionate developer who loves working with enthusiastic people on projects that matter.</h3>
-</div>
+# Francesco Pandolfi — Senior Software Engineer
 
-<p align="center">
-  I’m primarily a <b>Frontend Developer</b> specialized in <b>Angular</b>. However, when working on an application, you'll find me getting my hands dirty everywhere—whether it's building backends in <b>Node.js</b> or <b>Java</b>, or optimizing pipeline performance in <b>GitLab</b> and <b>Docker</b> builds.
-  <br/><br/>
-  I have a natural urge to keep learning and picking up new tools or technologies along the way. Right now, my main focus has shifted toward <b>AI systems development</b>, which is why I'm currently attending an <b>AI Engineering</b> course.
-</p>
+**Enterprise Architecture & AI Systems.**  
+Freelance consultant helping companies and engineering teams build reliable, fast, data-intensive B2B platforms integrated with production AI workflows.
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-  <a href="https://www.linkedin.com/in/francesco-pandolfi-dev/" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-</p>
+[![Website](https://img.shields.io/badge/pandolfi.xyz-11100f?style=for-the-badge&logo=vercel&logoColor=e5645e)](https://www.pandolfi.xyz/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-11100f?style=for-the-badge&logo=linkedin&logoColor=f0ece2)](https://www.linkedin.com/in/francesco-pandolfi-dev/)
+[![Email](https://img.shields.io/badge/francesco.pan%40gmail.com-11100f?style=for-the-badge&logo=gmail&logoColor=e5645e)](mailto:francesco.pan@gmail.com)
 
-<h3 align="center">Languages and Tools</h3>
+---
 
-<h4 align="center">Frontend</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-</p>
+### What I do
 
-<h4 align="center">Backend & Database</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-</p>
+- **Frontend Architecture & B2B Platforms** — Designing and hardening mission-critical applications, bringing order to complex codebases, real performance, and automated test suites.
+- **AI Systems & Process Automation** — Integrating deterministic AI pipelines in production (document extraction, RAG, multi-agent workflows) built to save real operational hours.
+- **Quality, Performance & Delivery** — Cutting technical debt, setting up production observability, and accelerating release pipelines to unlock team velocity.
 
-<h4 align="center">DevOps & Environments</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
-  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+### Selected Impact *(B2B under NDA)*
 
-<h4 align="center">Design & AI Editors</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-</p>
+- **International Sports Events (Enterprise B2B)** → Frontend architecture, shared UI libraries, and automated test suites for high-criticality operations platforms.
+- **AI & Document Intelligence** → Interfaces and workflows for platforms turning complex documents into structured, actionable data.
+- **40+ Enterprise Systems & ERPs** → 6+ years building data-intensive business platforms, from architectural design to production rollout.
+
+### Core Stack
+
+![Angular](https://img.shields.io/badge/Angular-181715?style=flat-square&logo=angular&logoColor=e5645e)
+![TypeScript](https://img.shields.io/badge/TypeScript-181715?style=flat-square&logo=typescript&logoColor=f0ece2)
+![Node.js](https://img.shields.io/badge/Node.js-181715?style=flat-square&logo=nodedotjs&logoColor=f0ece2)
+![Python](https://img.shields.io/badge/Python-181715?style=flat-square&logo=python&logoColor=f0ece2)
+![FastAPI](https://img.shields.io/badge/FastAPI-181715?style=flat-square&logo=fastapi&logoColor=e5645e)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181715?style=flat-square&logo=postgresql&logoColor=f0ece2)
+![Docker](https://img.shields.io/badge/Docker-181715?style=flat-square&logo=docker&logoColor=f0ece2)
+![Playwright](https://img.shields.io/badge/Playwright-181715?style=flat-square&logo=playwright&logoColor=e5645e)
+
+> *Zero over-engineering. Clean architectural boundaries, real tests, and focus on business outcomes.*
+
+---
+
+Full profile & contact: **[www.pandolfi.xyz](https://www.pandolfi.xyz/)** *(IT / [EN](https://www.pandolfi.xyz/en/))*
