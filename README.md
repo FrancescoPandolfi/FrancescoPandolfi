@@ -11,7 +11,7 @@ Freelance consultant helping companies and engineering teams build reliable, fas
 
 ### What I do
 
-- **Frontend Architecture & B2B Platforms** — Designing and hardening mission-critical applications, bringing order to complex codebases, real performance, and automated test suites.
+- **Frontend Architecture & B2B Platforms** — Designing and refactoring mission-critical applications, bringing order to complex codebases, real performance, and automated test suites.
 - **AI Systems & Process Automation** — Integrating deterministic AI pipelines in production (document extraction, RAG, multi-agent workflows) built to save real operational hours.
 - **Quality, Performance & Delivery** — Cutting technical debt, setting up production observability, and accelerating release pipelines to unlock team velocity.
 
