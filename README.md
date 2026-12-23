@@ -5,7 +5,6 @@ Freelance consultant helping companies and engineering teams build reliable, fas
 
 [![Website](https://img.shields.io/badge/pandolfi.xyz-11100f?style=for-the-badge&logo=vercel&logoColor=e5645e)](https://www.pandolfi.xyz/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-11100f?style=for-the-badge&logo=linkedin&logoColor=f0ece2)](https://www.linkedin.com/in/francesco-pandolfi-dev/)
-[![Email](https://img.shields.io/badge/francesco.pan%40gmail.com-11100f?style=for-the-badge&logo=gmail&logoColor=e5645e)](mailto:francesco.pan@gmail.com)
 
 ---
 
@@ -32,7 +31,7 @@ Freelance consultant helping companies and engineering teams build reliable, fas
 ![Docker](https://img.shields.io/badge/Docker-181715?style=flat-square&logo=docker&logoColor=f0ece2)
 ![Playwright](https://img.shields.io/badge/Playwright-181715?style=flat-square&logo=playwright&logoColor=e5645e)
 
-> *Zero over-engineering. Clean architectural boundaries, real tests, and focus on business outcomes.*
+Case studies & architecture details: **[pandolfi.xyz/en/#impact](https://www.pandolfi.xyz/en/#impact)**
 
 ---
 
