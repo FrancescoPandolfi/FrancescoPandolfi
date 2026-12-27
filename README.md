@@ -3,9 +3,7 @@
 **Business software, with AI inside.**  
 Freelance software engineer helping companies and software teams bring AI into the B2B platforms and ERPs they already use — less retyping, automated checks, and AI connected to everyday tools. 7 years building B2B software.
 
-*Italiano: Software engineer freelance — aiuto aziende e software house a portare l'AI nei gestionali B2B che usano già → **[francescopandolfi.it](https://francescopandolfi.it/)***
-
-**[francescopandolfi.it](https://francescopandolfi.it/)** *(IT / [EN](https://francescopandolfi.it/en/))* · **[LinkedIn](https://www.linkedin.com/in/francesco-pandolfi-dev/)**
+**[francescopandolfi.it](https://francescopandolfi.it/)** · **[LinkedIn](https://www.linkedin.com/in/francesco-pandolfi-dev/)**
 
 ---
 
@@ -28,4 +26,4 @@ Freelance software engineer helping companies and software teams bring AI into t
 
 ---
 
-Services & work: **[francescopandolfi.it/en/#impact](https://francescopandolfi.it/en/#impact)** · Official website: **[francescopandolfi.it](https://francescopandolfi.it/)**
+Services & work: **[francescopandolfi.it/en/#impact](https://francescopandolfi.it/en/#impact)** *(also in [IT](https://francescopandolfi.it/))*
