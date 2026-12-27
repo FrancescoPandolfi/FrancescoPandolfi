@@ -1,38 +1,45 @@
-# Francesco Pandolfi — Senior Software Engineer
+<a href="https://francescopandolfi.it/">
+  <img src="https://francescopandolfi.it/og-image.jpg" alt="Francesco Pandolfi — Software Engineer & AI, freelance" width="100%" />
+</a>
 
-**Enterprise Architecture & AI Systems.**  
-Freelance consultant helping companies and engineering teams build reliable, fast, data-intensive B2B platforms integrated with production AI workflows.
+# Francesco Pandolfi — Software & AI Engineer
 
-[![Website](https://img.shields.io/badge/pandolfi.xyz-11100f?style=for-the-badge&logo=vercel&logoColor=e5645e)](https://www.pandolfi.xyz/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-11100f?style=for-the-badge&logo=linkedin&logoColor=f0ece2)](https://www.linkedin.com/in/francesco-pandolfi-dev/)
+**Business software, with AI inside.**  
+Freelance software engineer helping companies and software teams bring AI into the B2B platforms and ERPs they already use — less retyping, automated checks, and AI connected to everyday tools. 7 years building B2B software.
+
+*Italiano: Software engineer freelance — aiuto aziende e software house a portare l'AI nei gestionali B2B che usano già → **[francescopandolfi.it](https://francescopandolfi.it/)***
+
+[![francescopandolfi.it](https://img.shields.io/badge/francescopandolfi.it-121110?style=for-the-badge&logo=vercel&logoColor=f06962)](https://francescopandolfi.it/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-121110?style=for-the-badge&logo=linkedin&logoColor=f4eee6)](https://www.linkedin.com/in/francesco-pandolfi-dev/)
 
 ---
 
-### What I do
+### What I build
 
-- **Frontend Architecture & B2B Platforms** — Designing and refactoring mission-critical applications, bringing order to complex codebases, real performance, and automated test suites.
-- **AI Systems & Process Automation** — Integrating deterministic AI pipelines in production (document extraction, RAG, multi-agent workflows) built to save real operational hours.
-- **Quality, Performance & Delivery** — Cutting technical debt, setting up production observability, and accelerating release pipelines to unlock team velocity.
+- **Data from documents** — AI reads orders and documents and prepares structured data for your ERP; a human checks and confirms.
+- **AI connected to your ERP** — Integrating AI directly into the data and tools teams already use every day, with automated validation checks.
+- **Fewer pointless steps** — Simplifying data-intensive B2B interfaces, APIs, databases, and operational workflows.
 
-### Selected Impact *(B2B under NDA)*
+### Experience & Open Source
 
-- **International Sports Events (Enterprise B2B)** → Frontend architecture, shared UI libraries, and automated test suites for high-criticality operations platforms.
-- **AI & Document Intelligence** → Interfaces and workflows for platforms turning complex documents into structured, actionable data.
-- **40+ Enterprise Systems & ERPs** → 6+ years building data-intensive business platforms, from architectural design to production rollout.
+- **40+ ERPs & B2B Platforms** *(in team · 7 years)* — Contributing across frontend architecture, APIs, databases, and integrations for operations teams.
+- **International Sports Events** *(in team)* — Frontend interfaces, shared UI components, and backend for systems running international events.
+- **Warranties, Orders & Repairs** *(in team)* — Reseller management platform with online store: Angular interface, end-to-end Playwright tests, and Java backend components.
+- **[Rebasilisk](https://github.com/FrancescoPandolfi/rebasilisk)** *(personal · open source, MIT)* — Fast Git client that runs in the browser. One Python file, one HTML file, zero dependencies.
 
 ### Core Stack
 
-![Angular](https://img.shields.io/badge/Angular-181715?style=flat-square&logo=angular&logoColor=e5645e)
-![TypeScript](https://img.shields.io/badge/TypeScript-181715?style=flat-square&logo=typescript&logoColor=f0ece2)
-![Node.js](https://img.shields.io/badge/Node.js-181715?style=flat-square&logo=nodedotjs&logoColor=f0ece2)
-![Python](https://img.shields.io/badge/Python-181715?style=flat-square&logo=python&logoColor=f0ece2)
-![FastAPI](https://img.shields.io/badge/FastAPI-181715?style=flat-square&logo=fastapi&logoColor=e5645e)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181715?style=flat-square&logo=postgresql&logoColor=f0ece2)
-![Docker](https://img.shields.io/badge/Docker-181715?style=flat-square&logo=docker&logoColor=f0ece2)
-![Playwright](https://img.shields.io/badge/Playwright-181715?style=flat-square&logo=playwright&logoColor=e5645e)
+![TypeScript](https://img.shields.io/badge/TypeScript-181615?style=flat-square&logo=typescript&logoColor=f4eee6)
+![Angular](https://img.shields.io/badge/Angular-181615?style=flat-square&logo=angular&logoColor=f06962)
+![Node.js](https://img.shields.io/badge/Node.js-181615?style=flat-square&logo=nodedotjs&logoColor=f4eee6)
+![Python](https://img.shields.io/badge/Python-181615?style=flat-square&logo=python&logoColor=f4eee6)
+![FastAPI](https://img.shields.io/badge/FastAPI-181615?style=flat-square&logo=fastapi&logoColor=f06962)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181615?style=flat-square&logo=postgresql&logoColor=f4eee6)
+![Docker](https://img.shields.io/badge/Docker-181615?style=flat-square&logo=docker&logoColor=f4eee6)
+![Playwright](https://img.shields.io/badge/Playwright-181615?style=flat-square&logo=playwright&logoColor=f06962)
 
-Case studies & architecture details: **[pandolfi.xyz/en/#impact](https://www.pandolfi.xyz/en/#impact)**
+Services & work: **[francescopandolfi.it/en/#impact](https://francescopandolfi.it/en/#impact)**
 
 ---
 
-Full profile & contact: **[www.pandolfi.xyz](https://www.pandolfi.xyz/)** *(IT / [EN](https://www.pandolfi.xyz/en/))*
+Official website & contact: **[francescopandolfi.it](https://francescopandolfi.it/)** *(IT / [EN](https://francescopandolfi.it/en/))*
